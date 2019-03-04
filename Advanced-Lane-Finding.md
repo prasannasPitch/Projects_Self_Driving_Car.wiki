@@ -1,8 +1,7 @@
 ## Advanced Lane Finding
 Udacity - Self-Driving Car NanoDegree
 
-Code   : https://github.com/prasannasPitch/Projects_Self_Driving_Car/tree/master/Advanced_Lane_Detection
-Output : https://youtu.be/oyZ-jrVh1gE
+![ezgif com-video-to-gif 1](https://user-images.githubusercontent.com/37708330/46537145-d6e60c00-c8b0-11e8-8e56-95864f0eb998.gif) 
 
 The objective is to detect the lanes from the image/video and find the possible path for the car to move between the lanes. The steps followed to achieve this are :
 
@@ -77,4 +76,6 @@ This project works well with the test image and the video given. But it is not r
 * Pipeline_Image.ipynb for Images
 * Pipeline_Video.ipynb for Video
 
-![ezgif com-video-to-gif 1](https://user-images.githubusercontent.com/37708330/46537145-d6e60c00-c8b0-11e8-8e56-95864f0eb998.gif) 
+Code - https://github.com/prasannasPitch/Projects_Self_Driving_Car/tree/master/Advanced_Lane_Detection  
+
+Output - https://youtu.be/oyZ-jrVh1gE
