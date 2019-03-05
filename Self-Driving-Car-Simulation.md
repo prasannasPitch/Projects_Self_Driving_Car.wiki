@@ -124,10 +124,10 @@ The final model consists of:
 
 ## Result <a name="result"></a>
 
-The model was able to navigate in the track 1 without running outside of the road.
+The model was able to navigate in track 1 without running outside of the road.
 
 
-Code : [CodeLink](https://github.com/prasannasPitch/Projects_Self_Driving_Car/tree/master/Behavioral_Cloning)
+Code : [CodeLink](https://github.com/prasannasPitch/Projects_Self_Driving_Car/tree/master/Behavioral_Cloning)  
 Full Video : [Video Link](https://youtu.be/cDPw8Onx3qk)
 
 
